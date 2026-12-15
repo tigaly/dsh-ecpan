@@ -1,15 +1,1 @@
-# Third-party notices
-
-本包为内部私有分发，包含以下第三方实现或其适配代码；各组件保留原许可。
-
-| 组件 | 版本/来源 | 许可 |
-|---|---|---|
-| Cloud Space Provider | 派生自工作区 `@xmanrui/dsh-im` 5.10.0-ecpan.2 | MIT |
-| DeepSeek Harness IM Host / connector / Bots UI | `@deepseek-ai/dsh-im*` 0.3.0-rc.1 | MIT |
-| Cordis | `@deepseek-ai/cordis` 4.2.0 | MIT |
-| Satori IM core | `@deepseek-ai/cordis-plugin-im-core` 5.0.1 | MIT |
-| Schemastery | `@deepseek-ai/schemastery` 3.20.0 | MIT |
-| React（开发测试；运行时由浏览器基线提供） | React / React DOM / React Test Renderer 18.3.1 | MIT |
-| esbuild（开发构建，不进入运行时依赖） | 0.25.9 | MIT |
-
-构建产物使用 esbuild 合并本包 Provider/官方适配代码；官方 Cordis、IM 与 Schemastery 包作为 peer 依赖保留外部引用。React 不被重复打包。
+IyBUaGlyZC1wYXJ0eSBub3RpY2VzCgrmnKzljIXkuLrlhoXpg6jnp4HmnInliIblj5HvvIzljIXlkKvku6XkuIvnrKzkuInmlrnlrp7njrDmiJblhbbpgILphY3ku6PnoIHvvJvlkITnu4Tku7bkv53nlZnljp/orrjlj6/jgIIKCnwg57uE5Lu2IHwg54mI5pysL+adpea6kCB8IOiuuOWPryB8CnwtLS18LS0tfC0tLXwKfCBDbG91ZCBTcGFjZSBQcm92aWRlciB8IOa0vueUn+iHquW3peS9nOWMuiBgQHhtYW5ydWkvZHNoLWltYCA1LjEwLjAtZWNwYW4uMiB8IE1JVCB8CnwgRGVlcFNlZWsgSGFybmVzcyBJTSBIb3N0IC8gY29ubmVjdG9yIC8gQm90cyBVSSB8IGBAZGVlcHNlZWstYWkvZHNoLWltKmAgMC4zLjAtcmMuMSB8IE1JVCB8CnwgQ29yZGlzIHwgYEBkZWVwc2Vlay1haS9jb3JkaXNgIDQuMi4wIHwgTUlUIHwKfCBTYXRvcmkgSU0gY29yZSB8IGBAZGVlcHNlZWstYWkvY29yZGlzLXBsdWdpbi1pbS1jb3JlYCA1LjAuMSB8IE1JVCB8CnwgU2NoZW1hc3RlcnkgfCBgQGRlZXBzZWVrLWFpL3NjaGVtYXN0ZXJ5YCAzLjIwLjAgfCBNSVQgfAp8IFJlYWN077yI5byA5Y+R5rWL6K+V77yb6L+Q6KGM5pe255Sx5rWP6KeI5Zmo5Z+657q/5o+Q5L6b77yJIHwgUmVhY3QgLyBSZWFjdCBET00gLyBSZWFjdCBUZXN0IFJlbmRlcmVyIDE4LjMuMSB8IE1JVCB8CnwgZXNidWlsZO+8iOW8gOWPkeaehOW7uu+8jOS4jei/m+WFpei/kOihjOaXtuS+nei1lu+8iSB8IDAuMjUuOSB8IE1JVCB8CgrmnoTlu7rkuqfniankvb/nlKggZXNidWlsZCDlkIjlubbmnKzljIUgUHJvdmlkZXIv5a6Y5pa56YCC6YWN5Luj56CB77yb5a6Y5pa5IENvcmRpc+OAgUlNIOS4jiBTY2hlbWFzdGVyeSDljIXkvZzkuLogcGVlciDkvp3otZbkv53nlZnlpJbpg6jlvJXnlKjjgIJSZWFjdCDkuI3ooqvph43lpI3miZPljIXjgIIK

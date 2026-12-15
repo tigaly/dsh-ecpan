@@ -1,14 +1,1 @@
-{
-  "name": "dsh-ecpan",
-  "private": true,
-  "type": "module",
-  "description": "云空间（Ecpan）官方连接器三件套：消息机器人 + 策略 + 云内容，共享一条 IM 连接。",
-  "workspaces": [
-    "packages/*"
-  ],
-  "license": "MIT",
-  "engines": {
-    "node": ">=22.19",
-    "dsh": "^0.3.0-rc.2"
-  }
-}
+ewogICJuYW1lIjogImRzaC1lY3BhbiIsCiAgInByaXZhdGUiOiB0cnVlLAogICJ0eXBlIjogIm1vZHVsZSIsCiAgImRlc2NyaXB0aW9uIjogIuS6keepuumXtO+8iEVjcGFu77yJ5a6Y5pa56L+e5o6l5Zmo5LiJ5Lu25aWX77ya5raI5oGv5py65Zmo5Lq6ICsg562W55WlICsg5LqR5YaF5a6577yM5YWx5Lqr5LiA5p2hIElNIOi/nuaOpeOAgiIsCiAgIndvcmtzcGFjZXMiOiBbCiAgICAicGFja2FnZXMvKiIKICBdLAogICJsaWNlbnNlIjogIk1JVCIsCiAgImVuZ2luZXMiOiB7CiAgICAibm9kZSI6ICI+PTIyLjE5IiwKICAgICJkc2giOiAiXjAuMy4wLXJjLjIiCiAgfQp9Cg==

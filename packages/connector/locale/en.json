@@ -1,7 +1,1 @@
-{
-  "meta": {
-    "title": "Cloud Space IM connector",
-    "description": "Connects Cloud Space direct and group chats to the official DeepSeek Harness IM host through the signed-in local desktop client.",
-    "detail": "docs/DETAIL.md"
-  }
-}
+ewogICJtZXRhIjogewogICAgInRpdGxlIjogIkNsb3VkIFNwYWNlIElNIGNvbm5lY3RvciIsCiAgICAiZGVzY3JpcHRpb24iOiAiQ29ubmVjdHMgQ2xvdWQgU3BhY2UgZGlyZWN0IGFuZCBncm91cCBjaGF0cyB0byB0aGUgb2ZmaWNpYWwgRGVlcFNlZWsgSGFybmVzcyBJTSBob3N0IHRocm91Z2ggdGhlIHNpZ25lZC1pbiBsb2NhbCBkZXNrdG9wIGNsaWVudC4iLAogICAgImRldGFpbCI6ICJkb2NzL0RFVEFJTC5tZCIKICB9Cn0K
