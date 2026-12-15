@@ -1,0 +1,14 @@
+{
+  "name": "dsh-ecpan",
+  "private": true,
+  "type": "module",
+  "description": "云空间（Ecpan）官方连接器三件套：消息机器人 + 策略 + 云内容，共享一条 IM 连接。",
+  "workspaces": [
+    "packages/*"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19",
+    "dsh": "^0.3.0-rc.2"
+  }
+}

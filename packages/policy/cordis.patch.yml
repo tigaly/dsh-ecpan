@@ -1,0 +1,26 @@
+# 云空间策略插件：只追加自己这一行，不覆盖、不改动官方 IM bundle 的任何行。
+#
+# 【装载顺序硬约束】本行必须排在同一 profile 的 `@deepseek-ai/dsh-im-bundle` 之后
+# （也就是 bundle 列表里本包排在 IM bundle 之后、本 patch 的 insert 落在官方行之后）。
+#
+# 理由（可复核）：
+#   1. cordis 的 prepend 实现是 unshift —— 后注册的 prepend 监听器排在最前
+#      （@deepseek-ai/cordis/lib/index.js:839,991：`const method = options.prepend ? "unshift" : "push"`）。
+#   2. 官方命令插件 `im-session-commands` 自己就用 prepend 注册监听器
+#      （@deepseek-ai/dsh-im-session-commands/src/index.ts:35-36）。
+#   3. 它命中内置命令（/stop /clear /new /status /help 与 passthrough）会真的执行并返回 handled
+#      （同包 src/commands.ts:147-197）——排在它之后的本插件就再也看不到那条命令。
+#
+# 因此：本插件只有"晚于 im-session-commands 装载"才能拿到命令权限判定权。
+# 顺序反了的后果与自检方法见 README「装载顺序」一节，并由
+# test/plugin.test.mjs 的两个用例逐字固定（一正一反）。
+#
+# 【不要隔离 im】本行**不加** `isolate`：本插件 inject 的就是默认作用域里的 `im`。
+# cordis 的 isolate 语义是「该名字只为下方插件在一个新标签组里解析，且**永不回落到**外层作用域，
+# 直到新作用域里有提供者，否则读取即抛」（@deepseek-ai/cordis/lib/types/context.d.ts:72-90）。
+# 官方 `im` 行只隔离了 `http`（`isolate: { http: im }`），`im` 服务本身提供在默认作用域；
+# 一旦写成 `isolate: { im: im }`，本行就会去一个没有 `im` 提供者的空组里找，永远 `pending`。
+# 这条约束由 scripts/check-package.mjs 静态断言（patch 内禁止出现任何 `isolate:`）。
+- insert:
+    - id: im-connector-ecpan-policy
+      name: '@tigaly/dsh-ecpan-policy'
